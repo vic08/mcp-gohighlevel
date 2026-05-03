@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "ghlApiKey": {
+      "type": "string",
+      "title": "GoHighLevel API Key",
+      "description": "Private Integration Token from your GoHighLevel sub-account"
+    },
+    "ghlLocationId": {
+      "type": "string",
+      "title": "GoHighLevel Location ID",
+      "description": "The Location (sub-account) ID to connect to"
+    }
+  },
+  "required": ["ghlApiKey", "ghlLocationId"]
+}
