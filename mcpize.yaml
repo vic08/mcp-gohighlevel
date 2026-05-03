@@ -1,0 +1,21 @@
+version: 1
+name: mcp-gohighlevel
+description: 'GoHighLevel CRM Connector MCP server — contacts, pipelines, conversations, calendars, and workflow automation. 25 tools.'
+runtime: typescript
+entry: src/index.ts
+
+build:
+  install: npm install
+  command: npm run build
+
+startCommand:
+  type: http
+  command: PORT=8080 node dist/index.js
+
+credentials:
+  - name: GHL_API_KEY
+    description: GoHighLevel Private Integration Token (Bearer token)
+    required: true
+  - name: GHL_LOCATION_ID
+    description: GoHighLevel Location (sub-account) ID
+    required: true
